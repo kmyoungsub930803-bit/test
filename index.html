@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>코드네임 : 헌법과 육군</title>
+
+  <style>
+
+    body{
+      margin:0;
+      padding:0;
+
+      background:#111;
+      color:white;
+
+      font-family:'Pretendard', sans-serif;
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      height:100vh;
+    }
+
+    .container{
+
+      width:90%;
+      max-width:500px;
+
+      background:#1e1e1e;
+
+      border-radius:20px;
+
+      padding:30px;
+
+      box-shadow:0 0 20px rgba(0,0,0,0.5);
+    }
+
+    h1{
+
+      text-align:center;
+
+      margin-bottom:30px;
+
+      color:#ffd54f;
+    }
+
+    .story{
+
+      line-height:1.8;
+
+      margin-bottom:30px;
+
+      font-size:18px;
+    }
+
+    button{
+
+      width:100%;
+
+      padding:15px;
+
+      font-size:18px;
+
+      border:none;
+
+      border-radius:10px;
+
+      background:#ffd54f;
+
+      font-weight:bold;
+
+      cursor:pointer;
+
+      margin-bottom:10px;
+    }
+
+    button:hover{
+
+      background:#ffca28;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <h1>
+      코드네임 : 헌법과 육군
+    </h1>
+
+    <div class="story">
+
+      이를 찾기 위해서는 헌법, 국군의 사명 군인의 책무,
+      군인정신, 부대가치와 관련된 문제를 해결해야 한다!
+
+    </div>
+
+    <button onclick="goNext()">
+      확인
+    </button>
+
+    <button onclick="endAnswer()">
+      종료
+    </button>
+
+  </div>
+
+  <script>
+
+    function goNext(){
+
+      // 다음 페이지 이동
+      location.href = "stage1.html";
+    }
+
+    function endAnswer(){
+
+      // 창 닫기
+      window.close();
+
+      // 모바일 대응
+      location.href = "about:blank";
+    }
+
+  </script>
+
+</body>
+</html>
